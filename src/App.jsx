@@ -153,14 +153,13 @@ detection, CSV billing uploads, and FOCUS data exploration.
               <span>dbt</span>
             </div>
 
-            <a
-              href="https://github.com/Infotact/FinOpsflow1"
-              target="_blank"
-              rel="noreferrer"
-              className="project-link"
-            >
-              View on GitHub ↗
-            </a>
+          <a
+  href="https://github.com/syedarbaz2021-sudo/FinOpsflow1"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  View on GitHub
+</a>
           </article>
 
           <article className="project-card upcoming">
